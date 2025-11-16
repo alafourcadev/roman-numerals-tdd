@@ -1,6 +1,8 @@
 
 
-// Fase RED: función aún sin implementar (debe hacer fallar el test)
 export function convert_number(roman: string): string {
-  return ''; // valor incorrecto a propósito
+  if (roman === "III") {
+    return "3";
+  }
+  throw new Error("Número romano no soportado todavía");
 }
